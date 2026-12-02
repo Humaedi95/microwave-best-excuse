@@ -1,8 +1,8 @@
 # The Microwave's Best Excuse
 
-[![Microwave's Best Excuse](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488.svg)](https://make.fun/competitions/u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
-[![microwave-best-excuse](https://make.fun/badge/microwave-best-excuse.svg)](https://github.com/Humaedi95/microwave-best-excuse)
-[![Best Game](https://make.fun/badge/best-game-01.svg)](https://make.fun/competitions/best-game-01)
+[![make.fun · u-bussines-alfie-the-microwave-s-best-excuse-d1275488](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
+[![rank](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/Humaedi95/microwave-best-excuse/rank.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
+[![reward](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/Humaedi95/microwave-best-excuse/reward.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 
 Entry for the make.fun bounty **"The Microwave's Best Excuse"** by [@humaedi-ahmad](https://make.fun/u/humaedi-ahmad).
 
